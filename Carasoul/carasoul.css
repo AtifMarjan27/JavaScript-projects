@@ -1,0 +1,7 @@
+.carousel img {
+    display: none;
+    width: 100%; /* Optional: Adjust width to fit your design */
+}
+.carousel img:first-child {
+    display: block; /* Show the first image by default */
+}

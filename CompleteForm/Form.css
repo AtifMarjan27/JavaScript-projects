@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #212121;
+   
+   
+    font-family: Arial, sans-serif;
+}
+.main-div{
+    padding: 20px;
+}
+.add-btn{
+    padding-left: 10px;
+    padding-right: 10px;
+    transition: opacity 0.15s;
+    
+    
+    border: none;
+}
+.add-btn:hover{
+    opacity: 0.5;
+}
+
+.form-div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+/* Style the form container */
+form {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    display: none;
+
+    flex-direction: column;
+    gap: 15px;
+}
+.form-inputs{
+    display: flex;
+    gap: 10px;
+    flex-direction: row;
+}
+#name-input,#lastname-input,#cars{
+    height: 35px;
+    padding-left: 10px;
+}
+button{
+    height: 40px;
+    background: linear-gradient(lightpink,lightblue);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 700;
+}
+.checkbox-div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.check-div{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+}

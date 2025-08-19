@@ -1,0 +1,57 @@
+body{
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: lightseagreen;
+}
+.passcard{
+    width: 100%;
+    max-width: 400px;
+    background-color: #fff;
+    padding: 20px;
+}
+.input-div{
+    width: 100%;
+    position: relative;
+   
+    flex-direction: row;
+    align-items: center;
+   
+}
+.input-text{
+    width: 100%;
+    height: 40px;
+}
+.input-text::-ms-reveal,
+.input-text::-ms-clear {
+  display: none;
+}
+
+.toggle{
+    position: absolute;
+    right: 15px;
+    top:-2px;
+    cursor: pointer;
+  
+}
+.testing{
+
+  display:grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 10px;
+  margin-top: 20px;
+}
+.first,.second,.third{
+    height: 15px;
+    border-radius: 20px;
+   
+    background-color: gray;
+}
+.test{
+ display:grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 10px;
+  margin-top: 20px;
+}

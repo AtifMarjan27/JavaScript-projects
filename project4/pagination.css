@@ -1,0 +1,21 @@
+.pagination{
+display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: center;
+padding: 200px;
+gap: 10px;
+color: white;
+}
+.p-tag{
+    background-color: aqua;
+}
+.buttons-div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.active{
+    background-color: brown;
+    color: white;
+}

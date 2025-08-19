@@ -1,0 +1,62 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.todoInput{
+    height: 35px;
+    width: 200px;
+    border: 0.2px solid black;
+    outline: none;
+    border-radius: 5px;
+
+}
+#todoBtn,#clearAllBtn{
+    height: 35px;
+      background: linear-gradient(rgb(121, 158, 121),rgb(97, 97, 70));
+   color: white;
+   border: none;
+   border-radius: 5px;
+   cursor: pointer;
+
+}
+.allTask{
+    display: column;
+    flex-direction: row;
+    align-items: center;
+}
+.completed {
+    text-decoration: line-through;
+}
+.pending {
+    text-decoration: none;
+}
+.list-style{
+
+     background: linear-gradient(rgb(121, 158, 121),rgb(97, 97, 70));
+   color: white;
+   display: flex;
+   align-items: center;
+   justify-content: space-around;
+   padding-left: 10px;
+   padding-right: 20px;
+   gap: 20px;
+   box-sizing: border-box;
+   border-radius: 5px;
+}
+.list-style button{
+    height: 30px;
+    border: none;
+    background-color: #212121;
+   color: white;
+   font-family: 'Times New Roman', Times, serif;
+   border-radius: 5px;
+   cursor: pointer;
+}
+.filters{
+    margin-top: 20px;
+}
+.filters button{
+    cursor: pointer;
+    margin-bottom: 20px;
+}

@@ -1,0 +1,74 @@
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #212121;
+    color: white;
+}
+.card-div{
+    display: flex;
+    flex-direction: column;
+}
+
+.likeheart{
+    width: 40px;
+    height: 40px;
+   
+    cursor: pointer;
+
+}
+.heart-like-div{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.like-div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 100px;
+    width: 400px;
+    height: 400px;
+    position: relative;
+}
+
+.virat-pic {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.hearticon {
+  
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 40px;
+    height: 40px;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.hearticon.show {
+    display: block;
+    animation: scaleUpDown 1s ease forwards;
+}
+
+@keyframes scaleUpDown {
+    0% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: translate(-50%, -50%) scale(1.5);
+        opacity: 1;
+    }
+    100% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 0;
+    }
+}

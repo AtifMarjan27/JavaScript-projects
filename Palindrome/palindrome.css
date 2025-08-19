@@ -1,0 +1,77 @@
+body{
+    background-color: rgb(185, 46, 185);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+}
+.palindromecard{
+    display: flex;
+    max-width: 450px;
+    width: 100%;
+    flex-direction: column;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    background-color: #fff;
+    padding-top: 20px;
+    border-radius: 10px;
+ 
+}
+.hh {
+    margin-top: 0px;
+    margin-bottom: 10px;
+   
+    font-size: 25px;
+}
+
+.pp{
+    margin-top: 0px;
+    margin-bottom: 10px;
+   font-size: 16px;
+}
+.palindromecard button{
+     width: 100%;
+    margin-top: 20px;
+    padding-top: 17px;
+   
+  
+    padding-bottom: 17px;
+    background-color:rgb(185, 46, 185) ;
+    color: white;
+    border: 1px solid rgb(185, 46, 185);
+    border-radius: 6px;
+    font-size: 16px;
+    display: block;
+    cursor: pointer;
+    font-weight: 400;
+
+     
+}
+.palindromecard input{
+    width: 100%;
+    padding-top: 17px;
+    padding-left: 10px;
+    padding-bottom: 17px;
+    border-radius: 6px;
+     outline: none;
+    border: 1px solid #aaa;
+    display: block;
+    box-sizing: border-box;
+    font-weight: 500;
+}
+.palindromecard input:focus{
+      border: 1px solid rgb(185, 46, 185);
+}
+.purple {
+    color: rgb(224, 52, 224);
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.black {
+    color: black;
+    font-size: 17px;
+    text-align: center;
+    font-weight: bolder;
+}
